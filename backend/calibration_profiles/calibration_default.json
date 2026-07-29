@@ -1,0 +1,16 @@
+{
+  "participant_id": "default",
+  "reference_angles": {
+    "abduccion_brazo": 6.3,
+    "antebrazo": 149.5,
+    "brazo": 19.8,
+    "cuello": 154.5,
+    "cuello_lateral": 9.0,
+    "muneca": 30.5,
+    "muneca_lateral": 148.5,
+    "tronco": 7.1,
+    "tronco_lateral": 28.9
+  },
+  "frames_used": 78,
+  "timestamp": "2026-06-26T20:59:54"
+}

@@ -1,0 +1,193 @@
+.ergo-panel {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5vw;
+  padding: 0.6vw;
+  background: #fafafa;
+  border-left: 0.08vw solid #ddd;
+  height: 100%;
+  overflow-y: auto;
+  font-size: 0.8vw;
+  min-width: 14vw;
+  max-width: 20vw;
+}
+
+/* Cabecera */
+.ergo-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.4vw;
+}
+
+.ergo-title {
+  font-weight: bold;
+  font-size: 0.9vw;
+  color: #1976d2;
+}
+
+.ergo-status-dot {
+  width: 0.6vw;
+  height: 0.6vw;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.ergo-status-dot.connected {
+  background: #4caf50;
+  box-shadow: 0 0 4px #4caf50;
+}
+
+.ergo-status-dot.disconnected {
+  background: #f44336;
+}
+
+/* Banner de tarea activa */
+.ergo-task-banner {
+  background: #e3f2fd;
+  border: 0.07vw solid #1976d2;
+  border-radius: 0.3vw;
+  padding: 0.3vw 0.5vw;
+  font-size: 0.75vw;
+  color: #1565c0;
+}
+
+/* Scores REBA / RULA */
+.ergo-scores-row {
+  display: flex;
+  gap: 0.4vw;
+}
+
+.ergo-risk-badge {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  border: 0.15vw solid #ccc;
+  border-radius: 0.4vw;
+  overflow: hidden;
+  background: white;
+}
+
+.ergo-risk-label {
+  font-size: 0.7vw;
+  font-weight: bold;
+  color: #555;
+  padding: 0.2vw 0;
+}
+
+.ergo-risk-score {
+  font-size: 1.6vw;
+  font-weight: bold;
+  line-height: 1.2;
+}
+
+.ergo-risk-nivel {
+  width: 100%;
+  text-align: center;
+  padding: 0.2vw;
+  font-size: 0.6vw;
+  font-weight: bold;
+  color: white;
+  margin-top: 0.2vw;
+}
+
+/* Ángulos */
+.ergo-angles-section {
+  display: flex;
+  flex-direction: column;
+  gap: 0.3vw;
+}
+
+.ergo-section-title {
+  font-weight: bold;
+  font-size: 0.75vw;
+  color: #444;
+  border-bottom: 0.05vw solid #ddd;
+  padding-bottom: 0.2vw;
+  margin-bottom: 0.1vw;
+}
+
+.ergo-angle-row {
+  display: flex;
+  align-items: center;
+  gap: 0.3vw;
+}
+
+.ergo-angle-label {
+  width: 4.5vw;
+  font-size: 0.7vw;
+  color: #555;
+  flex-shrink: 0;
+}
+
+.ergo-angle-bar-bg {
+  flex: 1;
+  height: 0.5vw;
+  background: #e0e0e0;
+  border-radius: 0.3vw;
+  overflow: hidden;
+}
+
+.ergo-angle-bar-fill {
+  height: 100%;
+  border-radius: 0.3vw;
+  transition: width 0.2s ease;
+}
+
+.ergo-angle-value {
+  width: 2.5vw;
+  font-size: 0.7vw;
+  text-align: right;
+  color: #333;
+  flex-shrink: 0;
+}
+
+/* Vídeo */
+.ergo-video-section {
+  display: flex;
+  flex-direction: column;
+  gap: 0.3vw;
+}
+
+.ergo-video-tabs {
+  display: flex;
+  gap: 0.3vw;
+}
+
+.ergo-tab {
+  flex: 1;
+  padding: 0.2vw 0.4vw;
+  font-size: 0.7vw;
+  border: 0.07vw solid #ccc;
+  border-radius: 0.3vw;
+  background: #f5f5f5;
+  cursor: pointer;
+}
+
+.ergo-tab.active {
+  background: #1976d2;
+  color: white;
+  border-color: #1976d2;
+}
+
+.ergo-video-stream {
+  width: 100%;
+  border-radius: 0.3vw;
+  border: 0.07vw solid #ddd;
+  background: #000;
+  min-height: 8vw;
+  object-fit: cover;
+}
+
+/* Sin datos */
+.ergo-no-data {
+  text-align: center;
+  color: #888;
+  font-size: 0.75vw;
+  padding: 0.5vw;
+}
+
+.ergo-disconnected {
+  color: #f44336;
+}

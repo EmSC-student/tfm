@@ -1,0 +1,15 @@
+*.pyc
+rtdeConfiguration.xml
+Playground*.py
+playground*.py
+log/
+logs/
+log_files
+URConnect/RobotServer/obj/
+URConnect/TestGui/obj/Debug/
+URConnect/RobotServer/bin/Debug/RobotServer.pdb
+URConnect/UniversalRobotsConnect/obj/Debug/
+*.suo
+*.pdb
+.idea
+orchestration_state.json

@@ -1,0 +1,129 @@
+.graphical-flow {
+  padding: 0.5vw;
+  background-color: #fafafa;
+  border-radius: 0.6vw;
+  width: 100%;
+  height: 100%;
+  max-width: 100%;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.graphical-flow h3 {
+  margin: 0 0 0.5vw 0;
+  text-align: left;
+  font-size: 1.2vw;
+  flex-shrink: 0;
+}
+
+.dependency-tree-root {
+  flex: 1;
+  overflow-x: auto;
+  overflow-y: auto;
+  background: white;
+  border: 1px solid #ddd;
+  border-radius: 0.3vw;
+}
+
+.dependency-svg {
+  background: #f9f9f9;
+}
+
+.task-node {
+  stroke-width: 2;
+  stroke: #333;
+  cursor: pointer;
+  transition: opacity 0.3s;
+  opacity: 0.7;
+}
+
+.task-node:hover {
+  opacity: 0.8;
+}
+
+.task-node.future-task {
+  fill: #fff9c4;
+  stroke: #ffd54f;
+}
+
+.task-node.current-task {
+  fill: #fdd835;
+  stroke: #f57f17;
+}
+
+.task-node.completed-task {
+  fill: #388e3c;
+  stroke: #2e7d32;
+}
+
+/* HUMAN1/HUMAN2 wie in TaskSequenceView */
+.task-node.human1 {
+  fill: #ffeb3b;   /* gleiche Gelb-Farbe wie .task-card.human1 */
+  stroke: #fbc02d;
+}
+
+.task-node.human2 {
+  fill: #ff9800;   /* gleiche Orange-Farbe wie .task-card.human2 */
+  stroke: #f57c00;
+}
+
+/* ROBOT wie .task-card.robot */
+.task-node.robot-future,
+.task-node.robot-current,
+.task-node.robot-completed {
+  fill: #64b5f6;
+  stroke: #1e88e5;
+}
+
+.task-node.completed-task.human1 {
+  fill: #dfba01; /* darker yellow than base human1 */
+}
+
+.task-node.completed-task.human2 {
+  fill: #bc8203; /* darker blue than base human2 */
+}
+
+.task-node.robot-completed {
+  fill: #0648f1; /* darker green for completed robot */
+}
+
+.task-node.selected {
+  stroke: #1aff00;
+  stroke-width: 3px;
+  opacity: 1;
+  filter: drop-shadow(0 0 6px rgba(17, 255, 0, 0.9));
+}
+
+.task-label {
+  font-size: 0.75vw;
+  font-weight: bold;
+  fill: #000;
+  pointer-events: none;
+}
+
+.task-actor {
+  font-size: 0.65vw;
+  fill: #555;
+  pointer-events: none;
+}
+
+.task-part {
+  font-size: 0.65vw;
+  fill: #555;
+  pointer-events: none;
+}
+
+.task-level,
+.task-level-header,
+.task-level-lanes,
+.dependency-groups-container,
+.dependency-group-container,
+.dependency-group-header,
+.dependency-group-label,
+.dependency-group-content,
+.flow-row,
+.flow-row-label {
+  display: none;
+}

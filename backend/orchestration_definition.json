@@ -1,0 +1,1332 @@
+{
+  "tasks": [
+    {
+      "task_id": "Cilinder base1",
+      "description": "Add the white base cilinder (shown piece) on the shown position. Note: Mind the colour of the piece!",
+      "part": "Assembly-seq1",
+      "actor": "ROBOT",
+      "piece_image": "Smartblanco.jpg",
+      "instruction_image": "1P1.jpg",
+      "fixed_to_human": false,
+      "pick_gripper": 60.0,
+      "pick_board": "pick_storage1",
+      "pick_approach": "",
+      "pick_approach_distance_m": 0.0,
+      "pick_grid_x": 4.0,
+      "pick_grid_y": 1.0,
+      "pick_height_m": 0.42,
+      "pick_rotation": [
+        {
+          "axis": "z",
+          "angle_deg": 0
+        }
+      ],
+      "place_board": "storage_blocks",
+      "place_grid_x": 4.0,
+      "place_grid_y": 1.0,
+      "place_approach": "",
+      "place_approach_distance_m": 0.0,
+      "place_height_m": 0.42,
+      "place_rotation": [
+        {
+          "axis": "z",
+          "angle_deg": 0
+        }
+      ],
+      "place_gripper": 60.0,
+      "dependencies": [],
+      "": "60",
+      "task_index": 0
+    },
+    {
+      "task_id": "Cilinder1",
+      "description": "Add the white cilinder (shown piece) on the shown position. Note: Only put the block do not press it.",
+      "part": "Assembly-seq1",
+      "actor": "ROBOT",
+      "piece_image": "Martblanco.jpg",
+      "instruction_image": "1P2.jpg",
+      "fixed_to_human": false,
+      "pick_gripper": 60.0,
+      "pick_board": "pick_storage",
+      "pick_approach": "",
+      "pick_approach_distance_m": 0.0,
+      "pick_grid_x": 7.0,
+      "pick_grid_y": 1.0,
+      "pick_height_m": 0.45,
+      "pick_rotation": [
+        {
+          "axis": "z",
+          "angle_deg": 0
+        }
+      ],
+      "place_board": "storage_blocks",
+      "place_grid_x": 4.0,
+      "place_grid_y": 1.0,
+      "place_approach": "",
+      "place_approach_distance_m": 0.0,
+      "place_height_m": 0.44,
+      "place_rotation": [
+        {
+          "axis": "z",
+          "angle_deg": 0
+        }
+      ],
+      "place_gripper": 60.0,
+      "dependencies": [
+        "Cilinder base1"
+      ],
+      "": "",
+      "task_index": 1
+    },
+    {
+      "task_id": "Insert-Cilinder1",
+      "description": "Press the cilinder.",
+      "part": "Assembly-seq1",
+      "actor": "HUMAN1",
+      "piece_image": null,
+      "instruction_image": "1P3.jpg",
+      "fixed_to_human": true,
+      "pick_gripper": 0.0,
+      "pick_board": "",
+      "pick_approach": "",
+      "pick_approach_distance_m": 0.0,
+      "pick_grid_x": 0.0,
+      "pick_grid_y": 0.0,
+      "pick_height_m": 0.0,
+      "pick_rotation": "",
+      "place_board": "",
+      "place_grid_x": 0.0,
+      "place_grid_y": 0.0,
+      "place_approach": "",
+      "place_approach_distance_m": 0.0,
+      "place_height_m": 0.0,
+      "place_rotation": "",
+      "place_gripper": 0.0,
+      "dependencies": [
+        "Cilinder1"
+      ],
+      "": "",
+      "task_index": 2
+    },
+    {
+      "task_id": "Housing1",
+      "description": "Add the white housing (shown piece) on the shown position. ",
+      "part": "Assembly-seq1",
+      "actor": "ROBOT",
+      "piece_image": "Pilar.jpg",
+      "instruction_image": "1P4.jpg",
+      "fixed_to_human": false,
+      "pick_gripper": 60.0,
+      "pick_board": "pick_storage1",
+      "pick_approach": "",
+      "pick_approach_distance_m": 0.0,
+      "pick_grid_x": 7.0,
+      "pick_grid_y": 1.0,
+      "pick_height_m": 0.4,
+      "pick_rotation": [
+        {
+          "axis": "z",
+          "angle_deg": 0
+        }
+      ],
+      "place_board": "storage_blocks",
+      "place_grid_x": 4.0,
+      "place_grid_y": 1.0,
+      "place_approach": "",
+      "place_approach_distance_m": 0.0,
+      "place_height_m": 0.42,
+      "place_rotation": [
+        {
+          "axis": "z",
+          "angle_deg": 0
+        }
+      ],
+      "place_gripper": 60.0,
+      "dependencies": [
+        "Insert-Cilinder1"
+      ],
+      "": "",
+      "task_index": 3
+    },
+    {
+      "task_id": "Weight-B-base1",
+      "description": "Add the white Big (written \"B\") weight base (shown piece) on the shown position. Note: Mind the colour of the piece!",
+      "part": "Assembly-seq1",
+      "actor": "ROBOT",
+      "piece_image": "BGblanco.jpg",
+      "instruction_image": "1P5.jpg",
+      "fixed_to_human": false,
+      "pick_gripper": 60.0,
+      "pick_board": "pick_storage",
+      "pick_approach": "",
+      "pick_approach_distance_m": 0.0,
+      "pick_grid_x": 1.0,
+      "pick_grid_y": 1.0,
+      "pick_height_m": 0.42,
+      "pick_rotation": [
+        {
+          "axis": "z",
+          "angle_deg": 0
+        }
+      ],
+      "place_board": "storage_blocks",
+      "place_grid_x": 1.0,
+      "place_grid_y": 4.0,
+      "place_approach": "",
+      "place_approach_distance_m": 0.0,
+      "place_height_m": 0.42,
+      "place_rotation": [
+        {
+          "axis": "z",
+          "angle_deg": 0
+        }
+      ],
+      "place_gripper": 60.0,
+      "dependencies": [],
+      "": "",
+      "task_index": 4
+    },
+    {
+      "task_id": "Weight1",
+      "description": "Add the weight 21 and 15 one on top of eachother (like shown) on the shown position. Note: Mind the number order!",
+      "part": "Assembly-seq1",
+      "actor": "ROBOT",
+      "piece_image": "NC1.jpg",
+      "instruction_image": "1P6.jpg",
+      "fixed_to_human": false,
+      "pick_gripper": 60.0,
+      "pick_board": "pick_storage1",
+      "pick_approach": "",
+      "pick_approach_distance_m": 0.0,
+      "pick_grid_x": 1.0,
+      "pick_grid_y": 1.0,
+      "pick_height_m": 0.4,
+      "pick_rotation": [
+        {
+          "axis": "z",
+          "angle_deg": 0
+        }
+      ],
+      "place_board": "storage_blocks",
+      "place_grid_x": 1.0,
+      "place_grid_y": 4.0,
+      "place_approach": "",
+      "place_approach_distance_m": 0.0,
+      "place_height_m": 0.42,
+      "place_rotation": [
+        {
+          "axis": "z",
+          "angle_deg": 0
+        }
+      ],
+      "place_gripper": 60.0,
+      "dependencies": [
+        "Weight-B-base1"
+      ],
+      "": "",
+      "task_index": 5
+    },
+    {
+      "task_id": "Screw-W1",
+      "description": "Add the white screw (shown piece) on the shown position and screw it. Note: Mind the colour!",
+      "part": "Assembly-seq1",
+      "actor": "ROBOT",
+      "piece_image": "tblanco.jpg",
+      "instruction_image": "1P7.jpg",
+      "fixed_to_human": false,
+      "pick_gripper": 60.0,
+      "pick_board": "pick_storage",
+      "pick_approach": "",
+      "pick_approach_distance_m": 0.0,
+      "pick_grid_x": 1.0,
+      "pick_grid_y": 2.0,
+      "pick_height_m": 0.4,
+      "pick_rotation": [
+        {
+          "axis": "z",
+          "angle_deg": 0
+        }
+      ],
+      "place_board": "storage_blocks",
+      "place_grid_x": 1.0,
+      "place_grid_y": 4.0,
+      "place_approach": "",
+      "place_approach_distance_m": 0.0,
+      "place_height_m": 0.44,
+      "place_rotation": [
+        {
+          "axis": "z",
+          "angle_deg": 0
+        }
+      ],
+      "place_gripper": 60.0,
+      "dependencies": [
+        "Weight1"
+      ],
+      "": "",
+      "task_index": 6
+    },
+    {
+      "task_id": "Weight-S-base1",
+      "description": "Add the orange Small (\"S\") weight base (shown piece) on the shown position. Note: Mind the colour of the piece!",
+      "part": "Assembly-seq1",
+      "actor": "ROBOT",
+      "piece_image": "BPnaranja.jpg",
+      "instruction_image": "1P9.jpg",
+      "fixed_to_human": false,
+      "pick_gripper": 60.0,
+      "pick_board": "pick_storage",
+      "pick_approach": "",
+      "pick_approach_distance_m": 0.0,
+      "pick_grid_x": 1.0,
+      "pick_grid_y": 3.0,
+      "pick_height_m": 0.42,
+      "pick_rotation": [
+        {
+          "axis": "z",
+          "angle_deg": 0
+        }
+      ],
+      "place_board": "storage_blocks",
+      "place_grid_x": 5.0,
+      "place_grid_y": 5.0,
+      "place_approach": "",
+      "place_approach_distance_m": 0.0,
+      "place_height_m": 0.42,
+      "place_rotation": [
+        {
+          "axis": "z",
+          "angle_deg": 0
+        }
+      ],
+      "place_gripper": 60.0,
+      "dependencies": [],
+      "": "",
+      "task_index": 7
+    },
+    {
+      "task_id": "Weight2",
+      "description": "Add the weight 24 (shown piece) on the shown position. Note: Mind the number!",
+      "part": "Assembly-seq1",
+      "actor": "ROBOT",
+      "piece_image": "C24.jpg",
+      "instruction_image": "1P10.jpg",
+      "fixed_to_human": false,
+      "pick_gripper": 60.0,
+      "pick_board": "pick_storage2",
+      "pick_approach": "",
+      "pick_approach_distance_m": 0.0,
+      "pick_grid_x": 2.0,
+      "pick_grid_y": 2.0,
+      "pick_height_m": 0.4,
+      "pick_rotation": [
+        {
+          "axis": "z",
+          "angle_deg": 0
+        }
+      ],
+      "place_board": "storage_blocks",
+      "place_grid_x": 5.0,
+      "place_grid_y": 5.0,
+      "place_approach": "",
+      "place_approach_distance_m": 0.0,
+      "place_height_m": 0.42,
+      "place_rotation": [
+        {
+          "axis": "z",
+          "angle_deg": 0
+        }
+      ],
+      "place_gripper": 60.0,
+      "dependencies": [
+        "Weight-S-base1"
+      ],
+      "": "",
+      "task_index": 8
+    },
+    {
+      "task_id": "Screw-W2",
+      "description": "Add the orange screw (shown piece) on the shown position and screw it. Note: Mind the colour!",
+      "part": "Assembly-seq1",
+      "actor": "ROBOT",
+      "piece_image": "tnaranja.jpg",
+      "instruction_image": "1P11.jpg",
+      "fixed_to_human": false,
+      "pick_gripper": 60.0,
+      "pick_board": "pick_storage",
+      "pick_approach": "",
+      "pick_approach_distance_m": 0.0,
+      "pick_grid_x": 1.0,
+      "pick_grid_y": 4.0,
+      "pick_height_m": 0.4,
+      "pick_rotation": [
+        {
+          "axis": "z",
+          "angle_deg": 0
+        }
+      ],
+      "place_board": "storage_blocks",
+      "place_grid_x": 5.0,
+      "place_grid_y": 5.0,
+      "place_approach": "",
+      "place_approach_distance_m": 0.0,
+      "place_height_m": 0.43,
+      "place_rotation": [
+        {
+          "axis": "z",
+          "angle_deg": 0
+        }
+      ],
+      "place_gripper": 60.0,
+      "dependencies": [
+        "Weight2"
+      ],
+      "": "",
+      "task_index": 9
+    },
+    {
+      "task_id": "Check1",
+      "description": "Verify everything, in case anything is misplaced rearrange it.",
+      "part": "Assembly-seq1",
+      "actor": "HUMAN1",
+      "piece_image": null,
+      "instruction_image": "1P12.jpg",
+      "fixed_to_human": true,
+      "pick_gripper": 0.0,
+      "pick_board": "",
+      "pick_approach": "",
+      "pick_approach_distance_m": 0.0,
+      "pick_grid_x": 0.0,
+      "pick_grid_y": 0.0,
+      "pick_height_m": 0.0,
+      "pick_rotation": "",
+      "place_board": "",
+      "place_grid_x": 0.0,
+      "place_grid_y": 0.0,
+      "place_approach": "",
+      "place_approach_distance_m": 0.0,
+      "place_height_m": 0.0,
+      "place_rotation": "",
+      "place_gripper": 0.0,
+      "dependencies": [
+        "Housing1",
+        "Screw-W1",
+        "Screw-W2"
+      ],
+      "": "",
+      "task_index": 10
+    },
+    {
+      "task_id": "Cilinder base2",
+      "description": "Add the orange cilinder base (shown piece) on the shown position. Note: Mind the colour of the piece!",
+      "part": "Assembly-seq2",
+      "actor": "ROBOT",
+      "piece_image": "Smartnaranja.jpg",
+      "instruction_image": "2P1.jpg",
+      "fixed_to_human": false,
+      "pick_gripper": 60.0,
+      "pick_board": "pick_storage1",
+      "pick_approach": "",
+      "pick_approach_distance_m": 0.0,
+      "pick_grid_x": 4.0,
+      "pick_grid_y": 3.0,
+      "pick_height_m": 0.42,
+      "pick_rotation": [
+        {
+          "axis": "z",
+          "angle_deg": 0
+        }
+      ],
+      "place_board": "place_seq2",
+      "place_grid_x": 5.0,
+      "place_grid_y": 4.0,
+      "place_approach": "",
+      "place_approach_distance_m": 0.0,
+      "place_height_m": 0.42,
+      "place_rotation": [
+        {
+          "axis": "z",
+          "angle_deg": 0
+        }
+      ],
+      "place_gripper": 60.0,
+      "dependencies": [],
+      "": "",
+      "task_index": 11
+    },
+    {
+      "task_id": "Cilinder2",
+      "description": "Add the orange cilinder (shown piece) on the shown position. Note: Only put the block do not press it.",
+      "part": "Assembly-seq2",
+      "actor": "ROBOT",
+      "piece_image": "Martnaranja.jpg",
+      "instruction_image": "2P2.jpg",
+      "fixed_to_human": false,
+      "pick_gripper": 60.0,
+      "pick_board": "pick_storage",
+      "pick_approach": "",
+      "pick_approach_distance_m": 0.0,
+      "pick_grid_x": 7.0,
+      "pick_grid_y": 3.0,
+      "pick_height_m": 0.45,
+      "pick_rotation": [
+        {
+          "axis": "z",
+          "angle_deg": 0
+        }
+      ],
+      "place_board": "place_seq2",
+      "place_grid_x": 5.0,
+      "place_grid_y": 4.0,
+      "place_approach": "",
+      "place_approach_distance_m": 0.0,
+      "place_height_m": 0.44,
+      "place_rotation": [
+        {
+          "axis": "z",
+          "angle_deg": 0
+        }
+      ],
+      "place_gripper": 60.0,
+      "dependencies": [
+        "Cilinder base2"
+      ],
+      "": "",
+      "task_index": 12
+    },
+    {
+      "task_id": "Insert-Cilinder2",
+      "description": "Press the cilinder.",
+      "part": "Assembly-seq2",
+      "actor": "HUMAN1",
+      "piece_image": null,
+      "instruction_image": "2P3.jpg",
+      "fixed_to_human": true,
+      "pick_gripper": 0.0,
+      "pick_board": "",
+      "pick_approach": "",
+      "pick_approach_distance_m": 0.0,
+      "pick_grid_x": 0.0,
+      "pick_grid_y": 0.0,
+      "pick_height_m": 0.0,
+      "pick_rotation": "",
+      "place_board": "",
+      "place_grid_x": 0.0,
+      "place_grid_y": 0.0,
+      "place_approach": "",
+      "place_approach_distance_m": 0.0,
+      "place_height_m": 0.0,
+      "place_rotation": "",
+      "place_gripper": 0.0,
+      "dependencies": [
+        "Cilinder2"
+      ],
+      "": "",
+      "task_index": 13
+    },
+    {
+      "task_id": "Housing2",
+      "description": "Add the housing (shown piece) on the shown position.",
+      "part": "Assembly-seq2",
+      "actor": "ROBOT",
+      "piece_image": "Pilar.jpg",
+      "instruction_image": "2P4.jpg",
+      "fixed_to_human": false,
+      "pick_gripper": 60.0,
+      "pick_board": "pick_storage1",
+      "pick_approach": "",
+      "pick_approach_distance_m": 0.0,
+      "pick_grid_x": 7.0,
+      "pick_grid_y": 3.0,
+      "pick_height_m": 0.42,
+      "pick_rotation": [
+        {
+          "axis": "z",
+          "angle_deg": 0
+        }
+      ],
+      "place_board": "place_seq2",
+      "place_grid_x": 5.0,
+      "place_grid_y": 4.0,
+      "place_approach": "",
+      "place_approach_distance_m": 0.0,
+      "place_height_m": 0.42,
+      "place_rotation": [
+        {
+          "axis": "z",
+          "angle_deg": 0
+        }
+      ],
+      "place_gripper": 60.0,
+      "dependencies": [
+        "Insert-Cilinder2"
+      ],
+      "": "",
+      "task_index": 14
+    },
+    {
+      "task_id": "Weight-B-base2",
+      "description": "Add the orange Big (written \"B\") weight base (shown piece) on the shown position. Note: Mind the colour of the piece!",
+      "part": "Assembly-seq2",
+      "actor": "ROBOT",
+      "piece_image": "BGnaranja.jpg",
+      "instruction_image": "2P5.jpg",
+      "fixed_to_human": false,
+      "pick_gripper": 60.0,
+      "pick_board": "pick_storage",
+      "pick_approach": "",
+      "pick_approach_distance_m": 0.0,
+      "pick_grid_x": 3.0,
+      "pick_grid_y": 1.0,
+      "pick_height_m": 0.42,
+      "pick_rotation": [
+        {
+          "axis": "z",
+          "angle_deg": 0
+        }
+      ],
+      "place_board": "place_seq2",
+      "place_grid_x": 2.0,
+      "place_grid_y": 1.0,
+      "place_approach": "",
+      "place_approach_distance_m": 0.0,
+      "place_height_m": 0.42,
+      "place_rotation": [
+        {
+          "axis": "z",
+          "angle_deg": 0
+        }
+      ],
+      "place_gripper": 60.0,
+      "dependencies": [],
+      "": "",
+      "task_index": 15
+    },
+    {
+      "task_id": "Weight12",
+      "description": "Add the weight 18 and 18 one on top of eachother (like shown) on the shown position. Note: Mind the number order!",
+      "part": "Assembly-seq2",
+      "actor": "ROBOT",
+      "piece_image": "NC218.jpg",
+      "instruction_image": "2P6B.jpg",
+      "fixed_to_human": false,
+      "pick_gripper": 60.0,
+      "pick_board": "pick_storage1",
+      "pick_approach": "",
+      "pick_approach_distance_m": 0.0,
+      "pick_grid_x": 1.0,
+      "pick_grid_y": 3.0,
+      "pick_height_m": 0.4,
+      "pick_rotation": [
+        {
+          "axis": "z",
+          "angle_deg": 0
+        }
+      ],
+      "place_board": "place_seq2",
+      "place_grid_x": 2.0,
+      "place_grid_y": 1.0,
+      "place_approach": "",
+      "place_approach_distance_m": 0.0,
+      "place_height_m": 0.42,
+      "place_rotation": [
+        {
+          "axis": "z",
+          "angle_deg": 0
+        }
+      ],
+      "place_gripper": 60.0,
+      "dependencies": [
+        "Weight-B-base2"
+      ],
+      "": "",
+      "task_index": 16
+    },
+    {
+      "task_id": "Screw-W12",
+      "description": "Add the orange screw (shown piece) on the shown position and screw it. Note: Mind the colour!",
+      "part": "Assembly-seq2",
+      "actor": "ROBOT",
+      "piece_image": "tnaranja.jpg",
+      "instruction_image": "2P7.jpg",
+      "fixed_to_human": false,
+      "pick_gripper": 60.0,
+      "pick_board": "pick_storage",
+      "pick_approach": "",
+      "pick_approach_distance_m": 0.0,
+      "pick_grid_x": 3.0,
+      "pick_grid_y": 2.0,
+      "pick_height_m": 0.4,
+      "pick_rotation": [
+        {
+          "axis": "z",
+          "angle_deg": 0
+        }
+      ],
+      "place_board": "place_seq2",
+      "place_grid_x": 2.0,
+      "place_grid_y": 1.0,
+      "place_approach": "",
+      "place_approach_distance_m": 0.0,
+      "place_height_m": 0.44,
+      "place_rotation": [
+        {
+          "axis": "z",
+          "angle_deg": 0
+        }
+      ],
+      "place_gripper": 60.0,
+      "dependencies": [
+        "Weight12"
+      ],
+      "": "",
+      "task_index": 17
+    },
+    {
+      "task_id": "Weight-S-base2",
+      "description": "Add the white Small (written \"S\") weight base (shown piece) on the shown position. Note: Mind the colour of the piece!",
+      "part": "Assembly-seq2",
+      "actor": "ROBOT",
+      "piece_image": "BPblanco.jpg",
+      "instruction_image": "2P9.jpg",
+      "fixed_to_human": false,
+      "pick_gripper": 60.0,
+      "pick_board": "pick_storage",
+      "pick_approach": "",
+      "pick_approach_distance_m": 0.0,
+      "pick_grid_x": 3.0,
+      "pick_grid_y": 3.0,
+      "pick_height_m": 0.42,
+      "pick_rotation": [
+        {
+          "axis": "z",
+          "angle_deg": 0
+        }
+      ],
+      "place_board": "place_seq2",
+      "place_grid_x": 2.0,
+      "place_grid_y": 4.0,
+      "place_approach": "",
+      "place_approach_distance_m": 0.0,
+      "place_height_m": 0.42,
+      "place_rotation": [
+        {
+          "axis": "z",
+          "angle_deg": 0
+        }
+      ],
+      "place_gripper": 60.0,
+      "dependencies": [],
+      "": "",
+      "task_index": 18
+    },
+    {
+      "task_id": "Weight22",
+      "description": "Add the weight 27 (shown piece) on the shown position. Note: Mind the number!",
+      "part": "Assembly-seq2",
+      "actor": "ROBOT",
+      "piece_image": "C27.jpg",
+      "instruction_image": "2P10.jpg",
+      "fixed_to_human": false,
+      "pick_gripper": 60.0,
+      "pick_board": "pick_storage2",
+      "pick_approach": "",
+      "pick_approach_distance_m": 0.0,
+      "pick_grid_x": 4.0,
+      "pick_grid_y": 3.0,
+      "pick_height_m": 0.4,
+      "pick_rotation": [
+        {
+          "axis": "z",
+          "angle_deg": 0
+        }
+      ],
+      "place_board": "place_seq2",
+      "place_grid_x": 2.0,
+      "place_grid_y": 4.0,
+      "place_approach": "",
+      "place_approach_distance_m": 0.0,
+      "place_height_m": 0.42,
+      "place_rotation": [
+        {
+          "axis": "z",
+          "angle_deg": 0
+        }
+      ],
+      "place_gripper": 60.0,
+      "dependencies": [
+        "Weight-S-base2"
+      ],
+      "": "",
+      "task_index": 19
+    },
+    {
+      "task_id": "Screw-W22",
+      "description": "Add the white screw (shown piece) on the shown position and screw it. Note: Mind the colour!",
+      "part": "Assembly-seq2",
+      "actor": "ROBOT",
+      "piece_image": "tblanco.jpg",
+      "instruction_image": "2P11.jpg",
+      "fixed_to_human": false,
+      "pick_gripper": 60.0,
+      "pick_board": "pick_storage",
+      "pick_approach": "",
+      "pick_approach_distance_m": 0.0,
+      "pick_grid_x": 3.0,
+      "pick_grid_y": 4.0,
+      "pick_height_m": 0.4,
+      "pick_rotation": [
+        {
+          "axis": "z",
+          "angle_deg": 0
+        }
+      ],
+      "place_board": "place_seq2",
+      "place_grid_x": 2.0,
+      "place_grid_y": 4.0,
+      "place_approach": "",
+      "place_approach_distance_m": 0.0,
+      "place_height_m": 0.43,
+      "place_rotation": [
+        {
+          "axis": "z",
+          "angle_deg": 0
+        }
+      ],
+      "place_gripper": 60.0,
+      "dependencies": [
+        "Weight22"
+      ],
+      "": "",
+      "task_index": 20
+    },
+    {
+      "task_id": "Check2",
+      "description": "Verify everything, in case anything is misplaced rearrange it.",
+      "part": "Assembly-seq2",
+      "actor": "HUMAN1",
+      "piece_image": null,
+      "instruction_image": "2P12.jpg",
+      "fixed_to_human": true,
+      "pick_gripper": 0.0,
+      "pick_board": "",
+      "pick_approach": "",
+      "pick_approach_distance_m": 0.0,
+      "pick_grid_x": 0.0,
+      "pick_grid_y": 0.0,
+      "pick_height_m": 0.0,
+      "pick_rotation": "",
+      "place_board": "",
+      "place_grid_x": 0.0,
+      "place_grid_y": 0.0,
+      "place_approach": "",
+      "place_approach_distance_m": 0.0,
+      "place_height_m": 0.0,
+      "place_rotation": "",
+      "place_gripper": 0.0,
+      "dependencies": [
+        "Housing2",
+        "Screw-W12",
+        "Screw-W22"
+      ],
+      "": "",
+      "task_index": 21
+    },
+    {
+      "task_id": "Cilinder base3",
+      "description": "Add the blue cilinder base (shown piece) on the shown position. Note: Mind the colour of the piece!",
+      "part": "Assembly-seq3",
+      "actor": "ROBOT",
+      "piece_image": "Smartclaro.jpg",
+      "instruction_image": "3P1.jpg",
+      "fixed_to_human": false,
+      "pick_gripper": 60.0,
+      "pick_board": "pick_storage1",
+      "pick_approach": "",
+      "pick_approach_distance_m": 0.0,
+      "pick_grid_x": 4.0,
+      "pick_grid_y": 5.0,
+      "pick_height_m": 0.42,
+      "pick_rotation": [
+        {
+          "axis": "z",
+          "angle_deg": 0
+        }
+      ],
+      "place_board": "place_seq3",
+      "place_grid_x": 2.0,
+      "place_grid_y": 2.0,
+      "place_approach": "",
+      "place_approach_distance_m": 0.0,
+      "place_height_m": 0.42,
+      "place_rotation": [
+        {
+          "axis": "z",
+          "angle_deg": 0
+        }
+      ],
+      "place_gripper": 60.0,
+      "dependencies": [],
+      "": "",
+      "task_index": 22
+    },
+    {
+      "task_id": "Cilinder3",
+      "description": "Add the blue cilinder (shown piece) on the shown position. Note: Only put the block not press it.",
+      "part": "Assembly-seq3",
+      "actor": "ROBOT",
+      "piece_image": "Martclaro.jpg",
+      "instruction_image": "3P2.jpg",
+      "fixed_to_human": false,
+      "pick_gripper": 60.0,
+      "pick_board": "pick_storage",
+      "pick_approach": "",
+      "pick_approach_distance_m": 0.0,
+      "pick_grid_x": 7.0,
+      "pick_grid_y": 5.0,
+      "pick_height_m": 0.45,
+      "pick_rotation": [
+        {
+          "axis": "z",
+          "angle_deg": 0
+        }
+      ],
+      "place_board": "place_seq3",
+      "place_grid_x": 2.0,
+      "place_grid_y": 2.0,
+      "place_approach": "",
+      "place_approach_distance_m": 0.0,
+      "place_height_m": 0.44,
+      "place_rotation": [
+        {
+          "axis": "z",
+          "angle_deg": 0
+        }
+      ],
+      "place_gripper": 60.0,
+      "dependencies": [
+        "Cilinder base3"
+      ],
+      "": "",
+      "task_index": 23
+    },
+    {
+      "task_id": "Insert-Cilinder3",
+      "description": "Press the cilinder.",
+      "part": "Assembly-seq3",
+      "actor": "HUMAN1",
+      "piece_image": null,
+      "instruction_image": "3P3.jpg",
+      "fixed_to_human": true,
+      "pick_gripper": 0.0,
+      "pick_board": "",
+      "pick_approach": "",
+      "pick_approach_distance_m": 0.0,
+      "pick_grid_x": 0.0,
+      "pick_grid_y": 0.0,
+      "pick_height_m": 0.0,
+      "pick_rotation": "",
+      "place_board": "",
+      "place_grid_x": 0.0,
+      "place_grid_y": 0.0,
+      "place_approach": "",
+      "place_approach_distance_m": 0.0,
+      "place_height_m": 0.0,
+      "place_rotation": "",
+      "place_gripper": 0.0,
+      "dependencies": [
+        "Cilinder3"
+      ],
+      "": "",
+      "task_index": 24
+    },
+    {
+      "task_id": "Housing3",
+      "description": "Add the housing (shown piece) on the shown position. ",
+      "part": "Assembly-seq3",
+      "actor": "ROBOT",
+      "piece_image": "Pilar.jpg",
+      "instruction_image": "3P4.jpg",
+      "fixed_to_human": false,
+      "pick_gripper": 60.0,
+      "pick_board": "pick_storage1",
+      "pick_approach": "",
+      "pick_approach_distance_m": 0.0,
+      "pick_grid_x": 7.0,
+      "pick_grid_y": 5.0,
+      "pick_height_m": 0.42,
+      "pick_rotation": [
+        {
+          "axis": "z",
+          "angle_deg": 0
+        }
+      ],
+      "place_board": "place_seq3",
+      "place_grid_x": 2.0,
+      "place_grid_y": 2.0,
+      "place_approach": "",
+      "place_approach_distance_m": 0.0,
+      "place_height_m": 0.42,
+      "place_rotation": [
+        {
+          "axis": "z",
+          "angle_deg": 0
+        }
+      ],
+      "place_gripper": 60.0,
+      "dependencies": [
+        "Insert-Cilinder3"
+      ],
+      "": "",
+      "task_index": 25
+    },
+    {
+      "task_id": "Weight-B-base3",
+      "description": "Add the blue Big (written \"B\") weight base (shown piece) on the shown position. Note: Mind the colour of the piece!",
+      "part": "Assembly-seq3",
+      "actor": "ROBOT",
+      "piece_image": "BGclaro.jpg",
+      "instruction_image": "3P5.jpg",
+      "fixed_to_human": false,
+      "pick_gripper": 60.0,
+      "pick_board": "pick_storage",
+      "pick_approach": "",
+      "pick_approach_distance_m": 0.0,
+      "pick_grid_x": 5.0,
+      "pick_grid_y": 1.0,
+      "pick_height_m": 0.42,
+      "pick_rotation": [
+        {
+          "axis": "z",
+          "angle_deg": 0
+        }
+      ],
+      "place_board": "place_seq3",
+      "place_grid_x": 7.0,
+      "place_grid_y": 4.0,
+      "place_approach": "",
+      "place_approach_distance_m": 0.0,
+      "place_height_m": 0.42,
+      "place_rotation": [
+        {
+          "axis": "z",
+          "angle_deg": 0
+        }
+      ],
+      "place_gripper": 60.0,
+      "dependencies": [],
+      "": "",
+      "task_index": 26
+    },
+    {
+      "task_id": "Weight13",
+      "description": "Add the weight 15 and 21 one on top of eachother (like shown) on the shown position. Note: Mind the number order!",
+      "part": "Assembly-seq3",
+      "actor": "ROBOT",
+      "piece_image": "NC3.jpg",
+      "instruction_image": "3P6B.jpg",
+      "fixed_to_human": false,
+      "pick_gripper": 60.0,
+      "pick_board": "pick_storage1",
+      "pick_approach": "",
+      "pick_approach_distance_m": 0.0,
+      "pick_grid_x": 1.0,
+      "pick_grid_y": 5.0,
+      "pick_height_m": 0.4,
+      "pick_rotation": [
+        {
+          "axis": "z",
+          "angle_deg": 0
+        }
+      ],
+      "place_board": "place_seq3",
+      "place_grid_x": 7.0,
+      "place_grid_y": 4.0,
+      "place_approach": "",
+      "place_approach_distance_m": 0.0,
+      "place_height_m": 0.42,
+      "place_rotation": [
+        {
+          "axis": "z",
+          "angle_deg": 0
+        }
+      ],
+      "place_gripper": 60.0,
+      "dependencies": [
+        "Weight-B-base3"
+      ],
+      "": "",
+      "task_index": 27
+    },
+    {
+      "task_id": "Screw-W13",
+      "description": "Add the blue screw (shown piece) on the shown position and screw it. Note: Mind the colour!",
+      "part": "Assembly-seq3",
+      "actor": "ROBOT",
+      "piece_image": "tclaro.jpg",
+      "instruction_image": "3P7.jpg",
+      "fixed_to_human": false,
+      "pick_gripper": 60.0,
+      "pick_board": "pick_storage",
+      "pick_approach": "",
+      "pick_approach_distance_m": 0.0,
+      "pick_grid_x": 5.0,
+      "pick_grid_y": 2.0,
+      "pick_height_m": 0.4,
+      "pick_rotation": [
+        {
+          "axis": "z",
+          "angle_deg": 0
+        }
+      ],
+      "place_board": "place_seq3",
+      "place_grid_x": 7.0,
+      "place_grid_y": 4.0,
+      "place_approach": "",
+      "place_approach_distance_m": 0.0,
+      "place_height_m": 0.44,
+      "place_rotation": [
+        {
+          "axis": "z",
+          "angle_deg": 0
+        }
+      ],
+      "place_gripper": 60.0,
+      "dependencies": [
+        "Weight13"
+      ],
+      "": "",
+      "task_index": 28
+    },
+    {
+      "task_id": "Weight-M-base3",
+      "description": "Add the orange Medium (written \"M\") weight base (shown piece) on the shown position. Note: Mind the colour of the piece!",
+      "part": "Assembly-seq3",
+      "actor": "ROBOT",
+      "piece_image": "BMnaranja.jpg",
+      "instruction_image": "3P9.jpg",
+      "fixed_to_human": false,
+      "pick_gripper": 60.0,
+      "pick_board": "pick_storage",
+      "pick_approach": "",
+      "pick_approach_distance_m": 0.0,
+      "pick_grid_x": 5.0,
+      "pick_grid_y": 3.0,
+      "pick_height_m": 0.42,
+      "pick_rotation": [
+        {
+          "axis": "z",
+          "angle_deg": 0
+        }
+      ],
+      "place_board": "place_seq3",
+      "place_grid_x": 6.0,
+      "place_grid_y": 2.0,
+      "place_approach": "",
+      "place_approach_distance_m": 0.0,
+      "place_height_m": 0.42,
+      "place_rotation": [
+        {
+          "axis": "z",
+          "angle_deg": 0
+        }
+      ],
+      "place_gripper": 60.0,
+      "dependencies": [],
+      "": "",
+      "task_index": 29
+    },
+    {
+      "task_id": "Weight23",
+      "description": "Add the weight 30 (shown piece) on the shown position. Note: Mind the number!",
+      "part": "Assembly-seq3",
+      "actor": "ROBOT",
+      "piece_image": "C30.jpg",
+      "instruction_image": "3P10.jpg",
+      "fixed_to_human": false,
+      "pick_gripper": 60.0,
+      "pick_board": "pick_storage2",
+      "pick_approach": "",
+      "pick_approach_distance_m": 0.0,
+      "pick_grid_x": 6.0,
+      "pick_grid_y": 4.0,
+      "pick_height_m": 0.4,
+      "pick_rotation": [
+        {
+          "axis": "z",
+          "angle_deg": 0
+        }
+      ],
+      "place_board": "place_seq3",
+      "place_grid_x": 6.0,
+      "place_grid_y": 2.0,
+      "place_approach": "",
+      "place_approach_distance_m": 0.0,
+      "place_height_m": 0.42,
+      "place_rotation": [
+        {
+          "axis": "z",
+          "angle_deg": 0
+        }
+      ],
+      "place_gripper": 60.0,
+      "dependencies": [
+        "Weight-M-base3"
+      ],
+      "": "",
+      "task_index": 30
+    },
+    {
+      "task_id": "Screw-W23",
+      "description": "Add the orange screw (shown piece) on the shown position and screw it. Note: Mind the colour!",
+      "part": "Assembly-seq3",
+      "actor": "ROBOT",
+      "piece_image": "tnaranja.jpg",
+      "instruction_image": "3P11.jpg",
+      "fixed_to_human": false,
+      "pick_gripper": 60.0,
+      "pick_board": "pick_storage",
+      "pick_approach": "",
+      "pick_approach_distance_m": 0.0,
+      "pick_grid_x": 5.0,
+      "pick_grid_y": 4.0,
+      "pick_height_m": 0.4,
+      "pick_rotation": [
+        {
+          "axis": "z",
+          "angle_deg": 0
+        }
+      ],
+      "place_board": "place_seq3",
+      "place_grid_x": 6.0,
+      "place_grid_y": 2.0,
+      "place_approach": "",
+      "place_approach_distance_m": 0.0,
+      "place_height_m": 0.44,
+      "place_rotation": [
+        {
+          "axis": "z",
+          "angle_deg": 0
+        }
+      ],
+      "place_gripper": 60.0,
+      "dependencies": [
+        "Weight23"
+      ],
+      "": "",
+      "task_index": 31
+    },
+    {
+      "task_id": "Check3",
+      "description": "Verify everything, in case anything is misplaced rearrange it.",
+      "part": "Assembly-seq3",
+      "actor": "HUMAN1",
+      "piece_image": null,
+      "instruction_image": "3P12.jpg",
+      "fixed_to_human": true,
+      "pick_gripper": 0.0,
+      "pick_board": "",
+      "pick_approach": "",
+      "pick_approach_distance_m": 0.0,
+      "pick_grid_x": 0.0,
+      "pick_grid_y": 0.0,
+      "pick_height_m": 0.0,
+      "pick_rotation": "",
+      "place_board": "",
+      "place_grid_x": 0.0,
+      "place_grid_y": 0.0,
+      "place_approach": "",
+      "place_approach_distance_m": 0.0,
+      "place_height_m": 0.0,
+      "place_rotation": "",
+      "place_gripper": 0.0,
+      "dependencies": [
+        "Housing3",
+        "Screw-W13",
+        "Screw-W23"
+      ],
+      "": "",
+      "task_index": 32
+    }
+  ],
+  "boards": {
+    "storage_blocks": {
+      "origin_pose_robot": [
+        -0.45354,
+        0.26452,
+        -0.45302,
+        3.14159,
+        0.0,
+        0.0
+      ],
+      "spacing_m": 0.04,
+      "spacing_x_m": 0.0325,
+      "spacing_y_m": 0.04
+    },
+    "pick_storage": {
+      "origin_pose_robot": [
+        0.28031,
+        0.26884,
+        -0.45595,
+        3.14159,
+        0.0,
+        0.0
+      ],
+      "spacing_m": 0.04,
+      "spacing_x_m": 0.0325,
+      "spacing_y_m": 0.04
+    },
+    "place_seq2": {
+      "origin_pose_robot": [
+        -0.23099,
+        0.5092,
+        -0.329,
+        3.14159,
+        0.0,
+        0.0
+      ],
+      "spacing_m": 0.04,
+      "spacing_x_m": 0.0325,
+      "spacing_y_m": 0.04
+    },
+    "place_seq3": {
+      "origin_pose_robot": [
+        -0.07466,
+        0.77741,
+        -0.21477,
+        3.14159,
+        0.0,
+        0.0
+      ],
+      "spacing_m": 0.04,
+      "spacing_x_m": 0.0325,
+      "spacing_y_m": 0.04
+    },
+    "pick_storage1": {
+      "origin_pose_robot": [
+        0.28052,
+        0.4936,
+        -0.45569,
+        3.14159,
+        0.0,
+        0.0
+      ],
+      "spacing_m": 0.04,
+      "spacing_x_m": 0.0325,
+      "spacing_y_m": 0.04
+    },
+    "pick_storage2": {
+      "origin_pose_robot": [
+        0.27885,
+        0.7159,
+        -0.45569,
+        3.14159,
+        0.0,
+        0.0
+      ],
+      "spacing_m": 0.04,
+      "spacing_x_m": 0.0325,
+      "spacing_y_m": 0.04
+    }
+  }
+}

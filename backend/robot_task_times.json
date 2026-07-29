@@ -1,0 +1,33 @@
+{
+  "task_times": {
+    "Cilinder base1": 26.273,
+    "Cilinder1": 25.803,
+    "Housing1": 25.806,
+    "Weight-B-base1": 26.042,
+    "Weight1": 25.075,
+    "Screw-W1": 26.367,
+    "Weight-S-base1": 25.436,
+    "Weight2": 25.551,
+    "Screw-W2": 25.804,
+    "Cilinder base2": 23.882,
+    "Cilinder2": 24.313,
+    "Housing2": 23.874,
+    "Weight-B-base2": 24.99,
+    "Weight12": 23.286,
+    "Screw-W12": 25.039,
+    "Weight-S-base2": 24.692,
+    "Weight22": 23.762,
+    "Screw-W22": 25.169,
+    "Cilinder base3": 23.443,
+    "Cilinder3": 23.766,
+    "Housing3": 22.848,
+    "Weight-B-base3": 24.347,
+    "Weight13": 22.678,
+    "Screw-W13": 24.344,
+    "Weight-M-base3": 23.635,
+    "Weight23": 21.943,
+    "Screw-W23": 24.06
+  },
+  "last_updated": "2026-06-26T20:56:05",
+  "total_tasks": 27
+}
